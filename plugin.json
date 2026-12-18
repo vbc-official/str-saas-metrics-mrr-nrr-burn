@@ -1,0 +1,17 @@
+{
+  "name": "str-saas-metrics-mrr-nrr-burn",
+  "displayName": "Calculating SaaS MRR, ARR, Net Revenue Retention, and Burn Multiple (Chuẩn hóa cách tính MRR, ARR, Net Revenue Retention và Burn Multiple SaaS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-saas-metrics-mrr-nrr-burn",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Calculating SaaS MRR, ARR, Net Revenue Retention, and Burn Multiple | Chuẩn hóa cách tính MRR, ARR, Net Revenue Retention và Burn Multiple SaaS - Thống nhất phương pháp tính doanh thu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-saas-metrics-mrr-nrr-burn (Chuẩn hóa cách tính MRR, ARR, Net Revenue Retention và Burn Multiple SaaS) to my current task",
+    "Validate inputs and checklist for str-saas-metrics-mrr-nrr-burn"
+  ]
+}
